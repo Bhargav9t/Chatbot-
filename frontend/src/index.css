@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+@theme {
+  --font-sans: "Roboto", sans-serif;
+  --color-flipkart-blue: #2874f0;
+  --color-flipkart-yellow: #ffe11b;
+  --color-flipkart-bg: #f1f3f6;
+  --color-flipkart-text: #212121;
+  --color-flipkart-gray: #878787;
+}
+
+body {
+  background-color: #f1f3f6; /* Flipkart background gray */
+  color: #212121;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Standard crisp scrollbar */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #f1f3f6;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #c2c2c2;
+  border-radius: 10px;
+}

@@ -1,0 +1,43 @@
+# Environment variables (sensitive - do not commit)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+backend.log
+backend_error.log
+backend_startup.log
+import.log
+
+# Diagnostic / temp output files
+diag_output.txt
+out.txt
+test_supabase.txt
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/build/
+frontend/.env.local
+frontend/.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
